@@ -1,0 +1,31 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local temporary folders
+.pip-tmp/
+
+# PyInstaller build outputs
+build/
+dist/
+*.spec.tmp
+
+# Windows executable artifacts
+*.exe
+
+# Local/generated helper outputs
+test_*.png
+apply_patch.py
+crop_gif.py
+remove_bg_gif.py
+scheduler_app_modified.py
+chopper flag.gif
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
